@@ -4,10 +4,30 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Hardmode-lesson09</title>
-    <script defer src="./script.js"></script>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        background-color: #f5f5f5;
+      }
+      input {
+        width: 100%;
+        padding: 10px;
+        font-size: 18px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+      p {
+        margin-top: 20px;
+        font-size: 20px;
+        color: #333;
+        min-height: 30px;
+      }
+    </style>
+    <script src="./script.js" defer></script>
   </head>
   <body>
-    <div class="input-1"></div>
-    <div class="input-2"></div>
+    <input type="text" id="text-input" placeholder="..." />
+    <p id="output"></p>
   </body>
 </html>
